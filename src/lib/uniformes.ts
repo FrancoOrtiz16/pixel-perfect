@@ -19,7 +19,7 @@ export const TIPOS_MOVIMIENTO_UNIFORME = [
 ] as const;
 export type TipoMovimientoUniforme = (typeof TIPOS_MOVIMIENTO_UNIFORME)[number]["valor"];
 
-// Lo que puede fabricar un proveedor. Los bolsos solo se registran aquí; su stock y deudas viven en Bolsos y Deudas.
+// Lo que puede fabricar un proveedor. La entrega de bolsos se registra en Bolsos y Deudas o como parte de un kit.
 export const PRODUCTOS_PROVEEDOR = [
   { valor: "Camisa", plural: "Camisas", campo: "precio_camisa" },
   { valor: "Chaqueta", plural: "Chaquetas", campo: "precio_chaqueta" },

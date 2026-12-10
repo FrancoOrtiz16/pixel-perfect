@@ -129,7 +129,7 @@ function Ficha() {
           </TabsContent>
           <TabsContent value="horario"><HorarioChopper c={c} /></TabsContent>
           {esAdmin && c.tipo === "Fijo" && <TabsContent value="asistencia"><AsistenciaChopper chopperId={id} nombre={c.nombre ?? "Chopper"} /></TabsContent>}
-          <TabsContent value="deudas"><DeudasChopper chopperId={id} vehiculo={c.vehiculo} /></TabsContent>
+          <TabsContent value="deudas"><DeudasChopper chopperId={id} vehiculo={c.vehiculo} estado={c.estado} /></TabsContent>
           <TabsContent value="tiempos"><PedidosChopper chopperId={id} vehiculo={c.vehiculo} /></TabsContent>
           <TabsContent value="score"><ScoreChopper chopperId={id} /></TabsContent>
           <TabsContent value="plan"><PlanMejora chopperId={id} /></TabsContent>
